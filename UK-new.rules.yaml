@@ -5,10 +5,10 @@ mode: rule
 proxies:
   - name: UK-IPv4
     type: ss
-    server: 35.177.14.203
-    port: 60301
+    server: 13.40.60.59
+    port: 27458
     cipher: chacha20-ietf-poly1305
-    password: "SzaYpnORUM6mCG8Jhf2b7h"
+    password: "ejvk7hb9r8Uu9g49vL9yX8"
   - name: UK-IPv6
     type: ss
     server: "2a05:d01c:f9a:c500:55ae:4fd9:bc94:ce5b"
