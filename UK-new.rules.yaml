@@ -11,10 +11,10 @@ proxies:
     password: "PV0bv9J39jusOL8F4OIfKI"
   - name: UK-IPv6
     type: ss
-    server: "2a05:d01c:f9a:c500:55ae:4fd9:bc94:ce5b"
-    port: 60301
+    server: "2a05:d01c:f9a:c500:ff95:b3d2:1e15:460b"
+    port: 55262
     cipher: chacha20-ietf-poly1305
-    password: "SzaYpnORUM6mCG8Jhf2b7h"
+    password: "PV0bv9J39jusOL8F4OIfKI"
 
 proxy-groups:
   # Choose IPv4 or IPv6 manually in the client; IPv4 is the default.
