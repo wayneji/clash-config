@@ -6,10 +6,10 @@ mode: rule
 proxies:
   - name: "US"
     type: ss
-    server: 162.243.94.228
-    port: 25619
+    server: 184.35.27.21
+    port: 36767
     cipher: chacha20-ietf-poly1305
-    password: "ZyQEhLftjnDrHKyLkr3UIm"
+    password: "nsHq20UNrk8WJO6S18OjUh"
 
 proxy-groups:
   # 自动选择延迟最低的节点（SFO3 或 SFO2）
