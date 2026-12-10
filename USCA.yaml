@@ -13,13 +13,12 @@ proxies:
     cipher: chacha20-ietf-poly1305
     password: "nsHq20UNrk8WJO6S18OjUh"
 
-  # USCA-IPv6 reserved for future use.
-  # - name: USCA-IPv6
-  #   type: ss
-  #   server: "YOUR_IPV6_ADDRESS"
-  #   port: 36767
-  #   cipher: chacha20-ietf-poly1305
-  #   password: "YOUR_IPV6_PASSWORD"
+  - name: USCA-IPv6
+    type: ss
+    server: "2600:1f14:453:8800:9f96:5a10:83b1:2cf8"
+    port: 36767
+    cipher: chacha20-ietf-poly1305
+    password: "nsHq20UNrk8WJO6S18OjUh"
 
 proxy-groups:
   # Choose IPv4 or IPv6 manually in the client.
@@ -27,7 +26,7 @@ proxy-groups:
     type: select
     proxies:
       - USCA-IPv4
-      # - USCA-IPv6
+      - USCA-IPv6
 
 rules:
   # Tailscale control traffic and local names.
