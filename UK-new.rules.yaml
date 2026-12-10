@@ -44,6 +44,10 @@ rules:
   - IP-CIDR6,fc00::/7,DIRECT,no-resolve
   - IP-CIDR6,fe80::/10,DIRECT,no-resolve
 
+  # OneDrive direct connections.
+  - DOMAIN,my.microsoftpersonalcontent.com,DIRECT
+  - DOMAIN-SUFFIX,files.1drv.com,DIRECT
+
   # Explicit domestic destinations.
   - DOMAIN-SUFFIX,baidu.com,DIRECT
   - DOMAIN-SUFFIX,cctv.com,DIRECT
