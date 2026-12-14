@@ -8,17 +8,17 @@ mode: rule
 proxies:
   - name: USCA-IPv4
     type: ss
-    server: 44.252.103.236
-    port: 14366
+    server: 159.89.183.109
+    port: 24297
     cipher: chacha20-ietf-poly1305
-    password: "DCqRd5YO53xq5VVlcGWSJv"
+    password: "in74g1s5K1d65ckujqbv8s"
 
   - name: USCA-IPv6
     type: ss
-    server: "2600:1f14:453:8800:31a:6dac:4777:c6fd"
-    port: 14366
+    server: "2604:a880:800:14:0:4:59f:b000"
+    port: 24297
     cipher: chacha20-ietf-poly1305
-    password: "DCqRd5YO53xq5VVlcGWSJv"
+    password: "in74g1s5K1d65ckujqbv8s"
 
 proxy-groups:
   # Choose IPv4 or IPv6 manually in the client.
